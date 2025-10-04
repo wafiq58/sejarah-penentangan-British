@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tok Janggut - Pejuang Kemerdekaan</title>
+<style>
+body {
+font-family: 'Poppins', sans-serif;
+margin: 0; padding: 0;
+background-color: #121212; /* warna latar malam */
+color: #e0e0e0; /* teks cerah */
+}
+header {
+background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+url('background-parchment.jpg') center/cover no-repeat;
+text-align: center;
+padding: 80px 20px;
+color: #ffcc66; /* warna emas lembut */
+}
+header h1 {
+font-size: 2.8em;
+margin: 0;
+}
+header p {
+font-size: 1.2em;
+color: #f2e6d0;
+}
+nav {
+background: #1f1f1f;
+text-align: center;
+padding: 15px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+}
+nav a {
+color: #ffcc66;
+margin: 0 15px;
+text-decoration: none;
+font-weight: bold;
+transition: color 0.3s;
+}
+nav a:hover {
+color: #ffffff;
+}
+section {
+padding: 40px;
+max-width: 900px;
+margin: auto;
+background: rgba(255,255,255,0.05);
+border-radius: 12px;
+margin-top: 30px;
+}
+h2 {
+color: #ffcc66;
+border-bottom: 2px solid #ffcc66;
+padding-bottom: 5px;
+}
+footer {
+background: #1f1f1f;
+color: #ccc;
+text-align: center;
+padding: 20px;
+margin-top: 40px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Tok Janggut</h1>
+<p>Pejuang Kemerdekaan dari Kelantan</p>
+</header>
+
+<nav>
+<a href="#latar">Latar Belakang</a>
+<a href="#sumbangan">Sumbangan</a>
+<a href="#kronologi">Kronologi</a>
+<a href="#galeri">Galeri</a>
+</nav>
+
+<section id="latar">
+<h2>Latar Belakang</h2>
+<p>Haji Hassan bin Panglima Mat Munas atau lebih dikenali sebagai Tok Janggut, lahir sekitar tahun 1850-an di Kampung Jeram, Pasir Puteh, Kelantan...</p>
+</section>
+
+<section id="sumbangan">
+<h2>Sumbangan</h2>
+<p>Beliau memimpin penentangan rakyat Pasir Puteh menentang penjajahan British pada tahun 1915...</p>
+</section>
+
+<section id="kronologi">
+<h2>Kronologi Penting</h2>
+<ul>
+<li>1915: British melantik Engku Besar Jeram sebagai pemungut cukai.</li>
+<li>Tok Janggut dan pengikutnya menentang dan berjaya menguasai Pasir Puteh seketika.</li>
+<li>Tok Janggut gugur dalam pertempuran menentang British.</li>
+</ul>
+</section>
+
+<section id="galeri">
+<h2>Galeri</h2>
+<p>[Letak gambar tokoh / peta / ilustrasi di sini]</p>
+</section>
+
+<footer>
+<p>&copy; 2025 Laman Sejarah Tok Janggut</p>
+</footer>
+</body>
+</html>
